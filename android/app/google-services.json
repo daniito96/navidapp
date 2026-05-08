@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "135810918100",
+    "firebase_url": "https://navidapp-family-default-rtdb.firebaseio.com",
+    "project_id": "navidapp-family",
+    "storage_bucket": "navidapp-family.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:135810918100:android:cb47e433364cece19dbd41",
+        "android_client_info": {
+          "package_name": "com.byteplus.navidapp_family"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAlncQ4cIDwAvarfYZckJwilZgh6RH1D6w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
